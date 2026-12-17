@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Makan malam Tahun Baru 2027</title>
+<meta name="claude:search" content="Undangan online makan malam menyambut Tahun Baru 2027 dengan latar langit malam dan animasi kembang api. Ada hitung mundur, detail acara, dress code, aturan kado, galeri, kolom RSVP lewat WhatsApp, dan musik biola. Nama tamu bisa diganti lewat tautan. Mirip undangan digital atau e-invitation.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* Layout: satu kolom sempit di atas langit malam; kembang api di latar tetap, konten bersusun seperti kartu undangan cetak. */
+:root {
+  --night: #080b1c;
+  --ink: #0f1430;
+  --gold: #d9b86a;
+  --gold-soft: #f0dfaa;
+  --text: #ece7da;
+  --muted: #9fa3bd;
+  --line: rgba(217,184,106,.28);
+  --display: "Cormorant Garamond", "Times New Roman", serif;
+  --body: "Jost", "Helvetica Neue", Arial, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: var(--night); color: var(--text); font-family: var(--body); font-weight: 300; font-size: 16px; line-height: 1.65; overflow-x: hidden; }
+#sky { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; display: block; }
+main { position: relative; z-index: 1; }
+.wrap { max-width: 640px; margin-inline: auto; padding-block: 4.5rem; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+section { text-align: center; }
+.eyebrow { font-size: .75rem; letter-spacing: .32em; text-transform: uppercase; color: var(--gold); font-weight: 400; }
+h1, h2 { font-family: var(--display); font-weight: 400; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.6rem, 11vw, 4.6rem); line-height: 1.02; font-style: italic; color: var(--gold-soft); text-shadow: 0 0 40px rgba(217,184,106,.35); }
+h1 .year { display: block; font-style: normal; font-weight: 600; letter-spacing: .12em; font-size: 1.25em; color: var(--text); }
+h2 { font-size: clamp(1.8rem, 6vw, 2.4rem); font-style: italic; color: var(--gold-soft); }
+p { margin: 0; }
+.lead { color: var(--muted); max-width: 46ch; margin-inline: auto; }
+.rule { width: 72px; height: 1px; background: var(--gold); margin: 1.6rem auto; opacity: .7; }
+.stack { display: grid; gap: 1rem; justify-items: center; }
+.hero { min-height: auto; padding-top: 5rem; }
+.guest { margin-top: 2rem; border: 1px solid var(--line); border-radius: 2px; padding: .9rem 1.6rem; background: rgba(8,11,28,.55); backdrop-filter: blur(6px); }
+.guest small { display: block; color: var(--muted); font-size: .8rem; letter-spacing: .08em; }
+.guest strong { font-family: var(--display); font-size: 1.7rem; font-weight: 600; color: var(--text); overflow-wrap: anywhere; }
+.date-line { font-family: var(--display); font-size: 1.5rem; letter-spacing: .04em; }
+.btn { appearance: none; border: 1px solid var(--gold); background: transparent; color: var(--gold-soft); font: 400 .8rem var(--body); letter-spacing: .22em; text-transform: uppercase; padding: .85rem 1.5rem; cursor: pointer; text-decoration: none; display: inline-block; transition: background .2s, color .2s; }
+.btn:hover { background: var(--gold); color: var(--night); }
+.btn:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, .fab:focus-visible { outline: 2px solid var(--gold-soft); outline-offset: 3px; }
+.btn.solid { background: var(--gold); color: var(--night); }
+.btn.solid:hover { background: var(--gold-soft); }
+.btns { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center; }
+.count { display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; max-width: 420px; margin: 1.5rem auto 0; }
+.count div { border-top: 1px solid var(--line); padding-top: .7rem; }
+.count b { display: block; font-family: var(--display); font-size: clamp(2rem, 9vw, 2.8rem); font-weight: 400; line-height: 1; font-variant-numeric: tabular-nums; color: var(--gold-soft); }
+.count span { font-size: .68rem; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); }
+.panel { background: rgba(15,20,48,.72); border: 1px solid var(--line); padding: 2rem 1.4rem; backdrop-filter: blur(6px); }
+dl.facts { display: grid; gap: 1.3rem; margin: 1.6rem 0 0; }
+dl.facts dt { font-size: .7rem; letter-spacing: .3em; text-transform: uppercase; color: var(--gold); }
+dl.facts dd { margin: .2rem 0 0; font-family: var(--display); font-size: 1.35rem; line-height: 1.35; }
+dl.facts dd small { display: block; font-family: var(--body); font-size: .88rem; color: var(--muted); margin-top: .25rem; line-height: 1.55; }
+.gift { border: 1px solid var(--gold); padding: 1.8rem 1.4rem; background: linear-gradient(180deg, rgba(217,184,106,.12), rgba(217,184,106,.03)); }
+.gift .price { font-family: var(--display); font-size: 2.3rem; color: var(--gold-soft); font-weight: 600; }
+.gallery { display: flex; gap: .8rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: .8rem; margin-top: 1.5rem; scrollbar-color: var(--gold) transparent; }
+.gallery figure { flex: 0 0 min(72%, 260px); min-width: 0; margin: 0; scroll-snap-align: center; }
+.gallery svg { width: 100%; aspect-ratio: 3/4; display: block; border: 1px solid var(--line); background: var(--ink); max-width: 100%; }
+.gallery figcaption { font-size: .78rem; color: var(--muted); margin-top: .5rem; }
+.navbtns { display: flex; gap: .6rem; justify-content: center; margin-top: .6rem; }
+.navbtns .btn { padding: .5rem 1rem; }
+form { display: grid; gap: 1rem; text-align: left; margin-top: 1.5rem; }
+label { font-size: .72rem; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); display: grid; gap: .4rem; }
+input, select, textarea { width: 100%; font: 300 1rem var(--body); color: var(--text); background: rgba(8,11,28,.8); border: 1px solid var(--line); padding: .8rem .9rem; border-radius: 0; letter-spacing: normal; text-transform: none; }
+textarea { min-height: 88px; resize: vertical; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.note { font-size: .85rem; color: var(--muted); text-align: center; }
+.out { display: none; margin-top: 1rem; text-align: left; border: 1px dashed var(--line); padding: 1rem; font-size: .9rem; color: var(--muted); white-space: pre-wrap; overflow-wrap: anywhere; }
+.out.on { display: block; }
+.host { font-size: .9rem; }
+.host .panel { padding: 1.4rem 1.2rem; }
+.linkout { word-break: break-all; color: var(--gold-soft); font-size: .85rem; margin-top: .6rem; min-height: 1.4em; }
+footer { padding: 2rem 16px 6rem; text-align: center; color: var(--muted); font-size: .85rem; position: relative; z-index: 1; }
+.fab { position: fixed; right: calc(16px + env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 5; display: flex; align-items: center; gap: .6rem; background: rgba(8,11,28,.88); border: 1px solid var(--gold); color: var(--gold-soft); padding: .7rem 1.1rem; font: 400 .72rem var(--body); letter-spacing: .2em; text-transform: uppercase; cursor: pointer; backdrop-filter: blur(6px); }
+.fab .bars { display: inline-flex; gap: 2px; align-items: flex-end; height: 14px; }
+.fab .bars i { width: 2px; background: var(--gold); height: 4px; display: block; }
+.fab.on .bars i { animation: eq 1s ease-in-out infinite; }
+.fab.on .bars i:nth-child(2) { animation-delay: .2s; } .fab.on .bars i:nth-child(3) { animation-delay: .4s; }
+@keyframes eq { 50% { height: 14px; } }
+@media (max-width: 420px) { .row { grid-template-columns: 1fr; } .wrap { padding-block: 3.5rem; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .fab.on .bars i { animation: none; height: 10px; } }
+</style>
+
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<main>
+  <section class="wrap hero">
+    <div class="stack">
+      <p class="eyebrow">Anda diundang</p>
+      <h1>Makan malam menyambut <span class="year">2027</span></h1>
+      <div class="rule"></div>
+      <p class="date-line">Kamis, 24 Desember 2026</p>
+      <p class="lead">Gen Z mengundang Anda untuk menutup tahun bersama, dengan hidangan malam, musik biola, dan kembang api.</p>
+      <div class="guest"><small>Kepada Yth.</small><strong id="guestName">Tamu Undangan</strong></div>
+      <div class="btns" style="margin-top:1rem">
+        <a class="btn solid" href="#rsvp">Konfirmasi hadir</a>
+        <button class="btn" id="boom" type="button">Nyalakan kembang api</button>
+      </div>
+      <div class="count" id="count" aria-label="Hitung mundur menuju acara">
+        <div><b id="cd">0</b><span>Hari</span></div>
+        <div><b id="ch">00</b><span>Jam</span></div>
+        <div><b id="cm">00</b><span>Menit</span></div>
+        <div><b id="cs">00</b><span>Detik</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="acara">
+    <div class="panel">
+      <p class="eyebrow">Detail acara</p>
+      <h2 style="margin-top:.6rem">Malam di ketinggian Kuningan</h2>
+      <dl class="facts">
+        <div><dt>Tanggal</dt><dd>Kamis, 24 Desember 2026</dd></div>
+        <div><dt>Waktu</dt><dd>Pukul <span id="jamText">19.00</span> WIB<small>Mohon hadir 15 menit lebih awal.</small></dd></div>
+        <div><dt>Tempat</dt><dd>Animale<small>MD Place Lantai 11, Jl. Setia Budi Selatan No. 7, Setia Budi, Kuningan, Jakarta 12910</small></dd></div>
+        <div><dt>Dress code</dt><dd>Elegant<small>Busana formal dan rapi. Warna gelap, emas, atau perak akan serasi dengan suasana.</small></dd></div>
+      </dl>
+      <div class="btns" style="margin-top:1.8rem">
+        <a class="btn" href="https://sites.google.com/view/undangan-digital-makan-malam-t/full-page-embed" target="_blank" rel="noopener">Lihat lokasi</a>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Animale+MD+Place+Setia+Budi+Selatan+Jakarta" target="_blank" rel="noopener">Buka Google Maps</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="kado" style="padding-top:0">
+    <div class="gift stack">
+      <p class="eyebrow">Ketentuan kado</p>
+      <h2>Setiap tamu wajib membawa kado</h2>
+      <p class="price">maksimal Rp50.000</p>
+      <p class="lead">Bungkus rapi dan beri nama pengirim. Kado akan dibagikan saat acara berlangsung.</p>
+    </div>
+  </section>
+
+  <section class="wrap" id="galeri" style="padding-top:0">
+    <p class="eyebrow">Galeri</p>
+    <h2 style="margin-top:.6rem">Malam-malam yang kami kenang</h2>
+    <p class="lead" style="margin-top:.8rem">Geser untuk melihat foto. Tempat foto di bawah masih contoh dan akan diganti dengan foto asli.</p>
+    <div class="gallery" id="gallery" tabindex="0" aria-label="Galeri foto"></div>
+    <div class="navbtns">
+      <button class="btn" type="button" id="prev" aria-label="Foto sebelumnya">&larr;</button>
+      <button class="btn" type="button" id="next" aria-label="Foto berikutnya">&rarr;</button>
+    </div>
+  </section>
+
+  <section class="wrap" id="rsvp" style="padding-top:0">
+    <div class="panel">
+      <p class="eyebrow">RSVP</p>
+      <h2 style="margin-top:.6rem">Konfirmasi kehadiran</h2>
+      <p class="lead" style="margin-top:.8rem">Isi data berikut, lalu kirim lewat WhatsApp. Mohon konfirmasi sebelum 21 Desember 2026.</p>
+      <form id="rsvpForm">
+        <label for="fName">Nama<input id="fName" name="nama" required autocomplete="name" placeholder="Nama lengkap"></label>
+        <div class="row">
+          <label for="fHadir">Kehadiran
+            <select id="fHadir"><option value="Hadir">Saya hadir</option><option value="Tidak bisa hadir">Maaf, tidak bisa hadir</option></select>
+          </label>
+          <label for="fJumlah">Jumlah orang<input id="fJumlah" type="number" min="1" max="5" value="1"></label>
+        </div>
+        <label for="fPesan">Pesan (opsional)<textarea id="fPesan" placeholder="Ucapan atau catatan, misalnya alergi makanan"></textarea></label>
+        <button class="btn solid" type="submit">Kirim lewat WhatsApp</button>
+      </form>
+      <div class="out" id="out" aria-live="polite"></div>
+      <p class="note" id="copyRow" hidden style="margin-top:.8rem"><button class="btn" type="button" id="copyMsg">Salin pesan</button></p>
+    </div>
+  </section>
+
+  <section class="wrap host" id="tamu" style="padding-top:0">
+    <div class="panel">
+      <p class="eyebrow">Untuk penyelenggara</p>
+      <h2 style="margin-top:.6rem">Buat tautan per tamu</h2>
+      <p class="note" style="margin-top:.6rem">Ketik nama tamu. Tautan yang dihasilkan menampilkan nama itu di bagian atas undangan.</p>
+      <form id="linkForm" style="margin-top:1rem">
+        <label for="gInput">Nama tamu<input id="gInput" placeholder="Contoh: Budi Santoso" autocomplete="off"></label>
+      </form>
+      <div class="linkout" id="linkOut">Tautan akan muncul di sini.</div>
+      <div class="btns" style="margin-top:.8rem"><button class="btn" type="button" id="copyLink">Salin tautan</button></div>
+    </div>
+  </section>
+</main>
+
+<footer>Gen Z &middot; Jakarta, Desember 2026<br>Sampai jumpa di malam pergantian tahun.</footer>
+
+<button class="fab" id="music" type="button" aria-pressed="false"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span id="musicLbl">Putar biola</span></button>
+
+<script>
+/* ===== Pengaturan yang mudah diganti ===== */
+var CONFIG = {
+  waNumber: "6281234567890",              // ganti dengan nomor WhatsApp penerima RSVP (format 62..., tanpa + atau 0)
+  eventStart: "2026-12-24T19:00:00+07:00" // jam acara (contoh 19.00 WIB)
+};
+
+/* ===== Nama tamu dari tautan (#Nama-Tamu) ===== */
+function guestFromHash() {
+  var h = location.hash.replace(/^#/, "");
+  if (!h) return "";
+  try { h = decodeURIComponent(h); } catch (e) {}
+  return h.replace(/[-_+]+/g, " ").replace(/\s+/g, " ").trim().slice(0, 60);
+}
+function applyGuest() {
+  var g = guestFromHash();
+  if (g && !/^(acara|kado|galeri|rsvp|tamu)$/i.test(g)) {
+    document.getElementById("guestName").textContent = g;
+    var f = document.getElementById("fName");
+    if (!f.value) f.value = g;
+  }
+}
+applyGuest();
+window.addEventListener("hashchange", applyGuest);
+
+/* ===== Hitung mundur ===== */
+var target = new Date(CONFIG.eventStart).getTime();
+function pad(n) { return String(n).padStart(2, "0"); }
+function tick() {
+  var d = Math.max(0, target - Date.now());
+  var s = Math.floor(d / 1000);
+  document.getElementById("cd").textContent = Math.floor(s / 86400);
+  document.getElementById("ch").textContent = pad(Math.floor(s % 86400 / 3600));
+  document.getElementById("cm").textContent = pad(Math.floor(s % 3600 / 60));
+  document.getElementById("cs").textContent = pad(s % 60);
+}
+tick(); setInterval(tick, 1000);
+(function () {
+  var t = new Date(CONFIG.eventStart);
+  var j = new Intl.DateTimeFormat("id-ID", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "Asia/Jakarta" }).format(t).replace(":", ".");
+  document.getElementById("jamText").textContent = j;
+})();
+
+/* ===== Kembang api ===== */
+var cv = document.getElementById("sky"), cx = cv.getContext("2d");
+var W = 0, H = 0, DPR = Math.min(window.devicePixelRatio || 1, 2);
+var rockets = [], sparks = [];
+var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var PALETTE = ["#f0dfaa", "#d9b86a", "#ffffff", "#ff9bb3", "#8fd3ff", "#c7a6ff", "#ffcf7a"];
+function resize() {
+  W = innerWidth; H = innerHeight;
+  cv.width = W * DPR; cv.height = H * DPR;
+  cx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  cx.fillStyle = "#080b1c"; cx.fillRect(0, 0, W, H);
+}
+addEventListener("resize", resize); resize();
+function burst(x, y, color) {
+  var n = 70 + Math.floor(Math.random() * 40), c2 = PALETTE[Math.floor(Math.random() * PALETTE.length)];
+  var power = 2.2 + Math.random() * 2.4;
+  for (var i = 0; i < n; i++) {
+    var a = Math.PI * 2 * i / n + Math.random() * .05, v = power * (.55 + Math.random() * .45);
+    sparks.push({ x: x, y: y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, life: 1, decay: .008 + Math.random() * .01, color: i % 3 ? color : c2 });
+  }
+}
+function launch(tx, ty) {
+  var x = tx != null ? tx : W * (.15 + Math.random() * .7);
+  rockets.push({ x: x, y: H + 10, tx: x, ty: ty != null ? ty : H * (.12 + Math.random() * .38), vy: -(7 + Math.random() * 2), color: PALETTE[Math.floor(Math.random() * PALETTE.length)] });
+}
+function frame() {
+  cx.globalCompositeOperation = "source-over";
+  cx.fillStyle = "rgba(8,11,28,.22)"; cx.fillRect(0, 0, W, H);
+  cx.globalCompositeOperation = "lighter";
+  for (var i = rockets.length - 1; i >= 0; i--) {
+    var r = rockets[i];
+    r.y += r.vy; r.vy *= .985;
+    cx.fillStyle = r.color; cx.beginPath(); cx.arc(r.x, r.y, 1.8, 0, 6.3); cx.fill();
+    if (r.y <= r.ty || r.vy > -1.6) { burst(r.x, r.y, r.color); rockets.splice(i, 1); }
+  }
+  for (var j = sparks.length - 1; j >= 0; j--) {
+    var p = sparks[j];
+    p.x += p.vx; p.y += p.vy; p.vx *= .985; p.vy = p.vy * .985 + .035; p.life -= p.decay;
+    if (p.life <= 0) { sparks.splice(j, 1); continue; }
+    cx.globalAlpha = Math.max(p.life, 0); cx.fillStyle = p.color;
+    cx.beginPath(); cx.arc(p.x, p.y, 1.5, 0, 6.3); cx.fill();
+  }
+  cx.globalAlpha = 1;
+  requestAnimationFrame(frame);
+}
+if (reduce) {
+  [[.2,.2],[.5,.14],[.8,.24],[.35,.35],[.68,.4]].forEach(function (p, i) { burst(W * p[0], H * p[1], PALETTE[i]); });
+  for (var k = 0; k < 90; k++) { sparks.forEach(function (s) { s.x += s.vx; s.y += s.vy; s.vx *= .985; s.vy = s.vy * .985 + .035; s.life -= s.decay; }); }
+  sparks = sparks.filter(function (s) { return s.life > 0; });
+  sparks.forEach(function (p) { cx.globalAlpha = p.life; cx.fillStyle = p.color; cx.beginPath(); cx.arc(p.x, p.y, 1.5, 0, 6.3); cx.fill(); });
+  cx.globalAlpha = 1;
+} else {
+  frame();
+  setInterval(function () { if (!document.hidden && rockets.length < 4) launch(); }, 1500);
+  setTimeout(function () { launch(); launch(); }, 300);
+}
+function salvo() { for (var i = 0; i < 5; i++) setTimeout(function () { launch(); }, i * 260); }
+document.getElementById("boom").addEventListener("click", function () { if (reduce) { burst(W / 2, H * .3, PALETTE[0]); } else salvo(); });
+document.addEventListener("pointerdown", function (e) {
+  if (reduce || e.target.closest("a,button,input,select,textarea,label,form")) return;
+  launch(e.clientX, e.clientY);
+});
+
+/* ===== Galeri (tempat foto contoh) ===== */
+var captions = ["Meja makan malam", "Denting gelas", "Tawa di tengah ruangan", "Hitung mundur", "Langit Jakarta", "Foto bersama"];
+var gal = document.getElementById("gallery");
+captions.forEach(function (cap, idx) {
+  var hue = [42, 330, 200, 270, 30, 160][idx], rays = "";
+  for (var i = 0; i < 28; i++) {
+    var a = Math.PI * 2 * i / 28, r1 = 12, r2 = 36 + (i % 3) * 8;
+    rays += '<line x1="' + (150 + Math.cos(a) * r1).toFixed(1) + '" y1="' + (150 + Math.sin(a) * r1).toFixed(1) + '" x2="' + (150 + Math.cos(a) * r2).toFixed(1) + '" y2="' + (150 + Math.sin(a) * r2).toFixed(1) + '" stroke="hsl(' + hue + ',70%,72%)" stroke-width="1.6" stroke-linecap="round"/>';
+  }
+  var f = document.createElement("figure");
+  f.innerHTML = '<svg viewBox="0 0 300 400" role="img" aria-label="Contoh foto ' + (idx + 1) + '"><rect width="300" height="400" fill="#0f1430"/><g transform="translate(0,-60)">' + rays + '</g><g transform="translate(0,70) scale(1.4) translate(-60,-40)"><circle cx="150" cy="150" r="2.5" fill="hsl(' + hue + ',80%,85%)"/></g><text x="150" y="350" text-anchor="middle" fill="#9fa3bd" font-family="Jost,Arial,sans-serif" font-size="13" letter-spacing="3">FOTO ' + (idx + 1) + '</text></svg><figcaption>' + cap + '</figcaption>';
+  gal.appendChild(f);
+});
+function slide(dir) { gal.scrollBy({ left: dir * (gal.clientWidth * .7), behavior: reduce ? "auto" : "smooth" }); }
+document.getElementById("prev").onclick = function () { slide(-1); };
+document.getElementById("next").onclick = function () { slide(1); };
+gal.addEventListener("keydown", function (e) { if (e.key === "ArrowRight") { slide(1); e.preventDefault(); } if (e.key === "ArrowLeft") { slide(-1); e.preventDefault(); } });
+
+/* ===== RSVP via WhatsApp ===== */
+var lastMsg = "";
+function copyText(txt, el) {
+  function fallback() {
+    var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).catch(fallback); else fallback();
+}
+document.getElementById("rsvpForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var nama = document.getElementById("fName").value.trim();
+  var hadir = document.getElementById("fHadir").value;
+  var jml = document.getElementById("fJumlah").value || "1";
+  var pesan = document.getElementById("fPesan").value.trim();
+  lastMsg = "Halo Gen Z, saya " + nama + ".\nKonfirmasi untuk Makan Malam Tahun Baru 2027 (24 Desember 2026, Animale): " + hadir + (hadir === "Hadir" ? ", jumlah " + jml + " orang" : "") + "." + (pesan ? "\nPesan: " + pesan : "");
+  var out = document.getElementById("out");
+  out.textContent = "Pesan untuk WhatsApp:\n\n" + lastMsg + "\n\nJika WhatsApp tidak terbuka, salin pesan ini dan kirim secara manual.";
+  out.classList.add("on"); document.getElementById("copyRow").hidden = false;
+  window.open("https://wa.me/" + CONFIG.waNumber + "?text=" + encodeURIComponent(lastMsg), "_blank");
+});
+document.getElementById("copyMsg").onclick = function () { copyText(lastMsg, document.getElementById("out")); };
+
+/* ===== Pembuat tautan tamu ===== */
+var linkOut = document.getElementById("linkOut"), gIn = document.getElementById("gInput"), lastLink = "";
+function makeLink() {
+  var slug = gIn.value.trim().replace(/[^A-Za-z0-9\u00C0-\u024F ]+/g, "").replace(/\s+/g, "-");
+  if (!slug) { linkOut.textContent = "Tautan akan muncul di sini."; lastLink = ""; return; }
+  lastLink = location.href.split("#")[0] + "#" + slug; linkOut.textContent = lastLink;
+}
+gIn.addEventListener("input", makeLink);
+document.getElementById("linkForm").addEventListener("submit", function (e) { e.preventDefault(); });
+document.getElementById("copyLink").onclick = function () { if (lastLink) copyText(lastLink, linkOut); };
+
+/* ===== Musik biola (disintesis, Auld Lang Syne) ===== */
+var ac = null, playing = false, master, timer = null;
+var BPM = 72, BEAT = 60 / BPM;
+/* Auld Lang Syne (lagu tradisional perpisahan tahun lama), nada D mayor. [mulai, durasi, nada MIDI] dalam ketukan */
+var MEL = [
+  [0,1,69],
+  [1,1.5,74],[2.5,.5,74],[3,1,74],[4,1,78],
+  [5,1.5,76],[6.5,.5,74],[7,1,76],[8,1,78],
+  [9,1.5,74],[10.5,.5,74],[11,1,78],[12,1,81],
+  [13,3,83],[16,1,83],
+  [17,1.5,81],[18.5,.5,78],[19,1,78],[20,1,74],
+  [21,1.5,76],[22.5,.5,74],[23,1,76],[24,1,78],
+  [25,1.5,74],[26.5,.5,71],[27,1,71],[28,1,69],
+  [29,3.6,74]
+];
+var CHORD_ROOTS = [50,45,50,43,50,45,43,50]; /* D A D G D A G D, satu akor per birama */
+var PASS = 33, seq = [];
+(function () {
+  for (var p = 0; p < 2; p++) {
+    var off = p * PASS;
+    MEL.forEach(function (m) { seq.push({ t: off + m[0], d: m[1], n: m[2], v: p ? 2 : 1 }); });
+    CHORD_ROOTS.forEach(function (r, i) {
+      seq.push({ t: off + 1 + i * 4, d: 4, n: r, v: 0 });
+      seq.push({ t: off + 1 + i * 4, d: 4, n: r + 7, v: 0 });
+      seq.push({ t: off + 1 + i * 4, d: 4, n: r + 16, v: 0 });
+    });
+  }
+  seq.sort(function (a, b) { return a.t - b.t; }); seq.loop = PASS * 2;
+})();
+function hz(m) { return 440 * Math.pow(2, (m - 69) / 12); }
+function note(n, when, dur, level) {
+  var bowed = level > 0;
+  var o = ac.createOscillator(), g = ac.createGain(), f = ac.createBiquadFilter();
+  o.type = bowed ? "sawtooth" : "triangle"; o.frequency.value = hz(n);
+  f.type = "lowpass"; f.frequency.value = bowed ? 2600 : 700; f.Q.value = .7;
+  if (bowed) {
+    var l = ac.createOscillator(), lg = ac.createGain();
+    l.frequency.value = 5.6; lg.gain.setValueAtTime(0, when); lg.gain.linearRampToValueAtTime(hz(n) * .006, when + Math.min(.5, dur * .6));
+    l.connect(lg); lg.connect(o.frequency); l.start(when); l.stop(when + dur + .4);
+  }
+  var peak = bowed ? (level > 1 ? .17 : .13) : .045;
+  g.gain.setValueAtTime(0, when); g.gain.linearRampToValueAtTime(peak, when + (bowed ? .14 : .35));
+  g.gain.setValueAtTime(peak, when + dur * .75); g.gain.linearRampToValueAtTime(0, when + dur + .25);
+  o.connect(f); f.connect(g); g.connect(master);
+  o.start(when); o.stop(when + dur + .35);
+}
+var pos = 0, cycleStart = 0;
+function pump() {
+  if (!playing) return;
+  var ahead = ac.currentTime + 1.2;
+  while (true) {
+    var e = seq[pos], when = cycleStart + e.t * BEAT;
+    if (when > ahead) break;
+    if (when >= ac.currentTime - .05) note(e.n, Math.max(when, ac.currentTime), e.d * BEAT * (e.v ? .97 : .98), e.v);
+    pos++;
+    if (pos >= seq.length) { pos = 0; cycleStart += seq.loop * BEAT; }
+  }
+}
+function startMusic() {
+  var AC = window.AudioContext || window.webkitAudioContext;
+  if (!AC) return false;
+  if (!ac) {
+    ac = new AC(); master = ac.createGain(); master.gain.value = .9;
+    var dly = ac.createDelay(1), fb = ac.createGain(), wet = ac.createGain();
+    dly.delayTime.value = .27; fb.gain.value = .35; wet.gain.value = .28;
+    master.connect(ac.destination); master.connect(dly); dly.connect(fb); fb.connect(dly); dly.connect(wet); wet.connect(ac.destination);
+  }
+  if (ac.state === "suspended") ac.resume();
+  pos = 0; cycleStart = ac.currentTime + .15; playing = true;
+  pump(); timer = setInterval(pump, 250);
+  return true;
+}
+function stopMusic() { playing = false; clearInterval(timer); if (ac) ac.suspend(); }
+var mb = document.getElementById("music"), ml = document.getElementById("musicLbl");
+mb.addEventListener("click", function () {
+  if (!playing) { if (startMusic()) { mb.classList.add("on"); mb.setAttribute("aria-pressed", "true"); ml.textContent = "Jeda musik"; } }
+  else { stopMusic(); mb.classList.remove("on"); mb.setAttribute("aria-pressed", "false"); ml.textContent = "Putar biola"; }
+});
+document.addEventListener("visibilitychange", function () { if (document.hidden && playing) { stopMusic(); mb.classList.remove("on"); mb.setAttribute("aria-pressed", "false"); ml.textContent = "Putar biola"; } });
+</script>
+
+</body>
+</html>
